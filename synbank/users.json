@@ -1,0 +1,17 @@
+{
+    "User A": {
+        "password": "1234",
+        "balance": 0.0,
+        "history": [
+            "Deposited $50.0",
+            "Transferred $50.0 to User B"
+        ]
+    },
+    "User B": {
+        "password": "12345",
+        "balance": 50.0,
+        "history": [
+            "Received $50.0 from User A"
+        ]
+    }
+}
